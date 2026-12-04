@@ -1,2 +1,4 @@
 library(tidyverse)
-daten <- read_csv("data/betriebsdaten.csv")
+daten <- read_csv("data/betriebsdaten.csv") 
+
+
