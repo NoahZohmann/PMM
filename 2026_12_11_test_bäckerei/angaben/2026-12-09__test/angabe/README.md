@@ -176,7 +176,9 @@ Versuch 1 (df = 1 und df = 6). Erkläre, warum sich der p-Wert ändert, obwohl X
 gleich bleibt.
 
 ```text
-<bitte hier Deine Antwort formulieren>
+Der p-Wert aus Aufgabe 2 (df = 3) beträgt 0,0040 (genauer 0,00397). Bei Versuch 1 mit df = 1 beträgt der p-Wert 0,00026, mit df = 6 beträgt er 0,0381.
+
+Der p-Wert ändert sich, weil X² = 13,33 zwar gleich bleibt, die Chi-Quadrat-Verteilung aber von den Freiheitsgraden abhängt. Bei größerem df ist die Verteilung breiter bzw. weiter nach rechts verschoben, sodass derselbe X²-Wert weniger weit im rechten Rand liegt und der p-Wert größer wird (df = 6: p = 0,0381). Bei df = 1 ist die Verteilung schmaler, X² = 13,33 liegt sehr weit rechts, und daher ist der p-Wert viel kleiner (0,00026).
 ```
 
 **3b** (2 P) Was zeigt Versuch 2? Nenne X² bei den verdoppelten Zahlen und
@@ -184,7 +186,7 @@ erkläre, ob die Backlinien dadurch unterschiedlichere Ergebnisse liefern als
 vorher.
 
 ```text
-<bitte hier Deine Antwort formulieren>
+Bei verdoppelten beobachteten Häufigkeiten wird X² doppelt so groß wie vorher, nämlich 26,66 statt 13,33. Die Backlinien liefern dadurch aber nicht unterschiedlichere Ergebnisse als vorher: Die Anteile und das Muster in der Tabelle bleiben genau gleich, nur die Fallzahl hat sich verdoppelt. Jeder Zellbeitrag verdoppelt sich, weil die Abweichungen doppelt so groß werden (Abweichung² wird viermal so groß) und der erwartete Wert ebenfalls doppelt so groß ist. X² wächst also allein durch mehr Fälle, ohne dass der Zusammenhang stärker wird.
 ```
 
 **3c** (2 P) Denke dir eine zweite Bäckerei mit derselben Kreuztabelle der
@@ -193,7 +195,9 @@ ob der p-Wert über oder unter 0,05 liegt. Wie lautet die Entscheidung über H�
 und was bedeutet sie für die vier Linien dieser Bäckerei, was nicht?
 
 ```text
-<bitte hier Deine Antwort formulieren>
+Bei 4 Zeilen und 2 Spalten ist df = (4 − 1) · (2 − 1) = 3. Für df = 3 liegt der Grenzwert für p < 0,05 bei X² = 7,81. Da X² = 2,1 deutlich unter 7,81 liegt, ist der p-Wert größer als 0,05 (er beträgt etwa 0,55).
+
+Die Nullhypothese (kein Zusammenhang zwischen Backlinie und Toleranz) wird daher nicht verworfen. Für die vier Linien bedeutet das, dass die Daten keinen statistischen Beleg dafür liefern, dass sich die Linien in der Häufigkeit von Teiglingen außerhalb der Toleranz unterscheiden. Es bedeutet aber nicht, dass die Linien tatsächlich gleich sind oder dass die Nullhypothese bewiesen wäre; ein kleiner Unterschied könnte auch wegen der zu kleinen Stichprobe nicht erkennbar sein.
 ```
 
 **3d** (2 P) In der Bäckerei gehen rund 392 Teiglinge in den Test ein, bei den
@@ -202,7 +206,7 @@ das, der Zusammenhang bei den Studierenden ist „4000-mal stärker"? Begründe 
 den beiden Gründen, die X² größer machen.
 
 ```text
-<bitte hier Deine Antwort formulieren>
+Nein, aus dem Verhältnis der X²-Werte kann man nicht schließen, dass der Zusammenhang bei den Studierenden 4000-mal stärker ist. X² wird aus zwei Gründen größer, ohne dass der Zusammenhang stärker sein muss: Erstens wächst X² mit der Fallzahl – bei den Studierenden sind es rund 362 000 statt rund 392 Fälle, und mit mehr Beobachtungen werden Abweichungen stärker gewichtet. Zweitens wächst X² mit der Größe der Tabelle bzw. mit den Freiheitsgraden: Die Studierendentabelle hat 10 Zeilen × 6 Spalten und damit df = 45, die Bäckerei-Tabelle nur 4 × 2 Zellen und df = 3; mehr Zellen liefern mehr Summanden und damit ein größeres X². Um die Stärke eines Zusammenhangs zu vergleichen, braucht man ein von Fallzahl und Tabellengröße unabhängiges Maß (z. B. Cramérs V) sowie den p-Wert.
 ```
 
 ### Aufgabe 4
@@ -211,7 +215,7 @@ den beiden Gründen, die X² größer machen.
 niedrigsten Frauenanteil im Bachelor, jeweils mit dem Prozentsatz.
 
 ```text
-<bitte hier Deine Antwort formulieren>
+Den höchsten Frauenanteil im Bachelor hat die Fachrichtung Gesundheit und Soziales mit 76,9 %. Den niedrigsten Frauenanteil im Bachelor hat die Fachrichtung Informatik und Kommunikation mit 20,4 %.
 ```
 
 **4b** (3 P) Nenne drei Zellen mit der größten Abweichung. Schreibe zu jeder:
@@ -219,7 +223,10 @@ Fachrichtung, Spalte, Abweichungswert und ob dort mehr oder weniger Studierende
 beobachtet werden als erwartet.
 
 ```text
-<bitte hier Deine Antwort formulieren>
+Die drei Zellen mit der größten Abweichung sind:
+1. Informatik und Kommunikation, Spalte Bachelor_männlich: Abweichung +79,9 – es werden dort deutlich mehr männliche Studierende beobachtet als erwartet.
+2. Pädagogik, Spalte Bachelor_weiblich: Abweichung +69,4 – es werden dort mehr weibliche Studierende beobachtet als erwartet.
+3. Technik und Ingenieurwesen, Spalte Bachelor_männlich: Abweichung +69,4 – es werden dort mehr männliche Studierende beobachtet als erwartet.
 ```
 
 **4c** (3 P) Beschreibe in drei bis vier Sätzen das Muster: Welche
@@ -227,12 +234,12 @@ Fachrichtungen sind von Frauen oder von Männern stärker besetzt als erwartet?
 Ändert sich das Muster vom Bachelor über den Master zum Doktorat?
 
 ```text
-<bitte hier Deine Antwort formulieren>
+Im Bachelor sind vor allem Pädagogik (Frauen +69,4, Männer −19,2), Kunst und Geisteswissenschaften (Frauen +30,9, Männer −17,2), Sozialwissenschaften (Frauen +16,1, Männer −19,2) und Gesundheit und Soziales (Frauen +19,7, Männer −56,5) stärker weiblich besetzt als erwartet, während Informatik und Kommunikation (Frauen −47,2, Männer +79,9) sowie Technik und Ingenieurwesen (Frauen −45,0, Männer +69,4) stark männlich geprägt sind. Wirtschaft und Recht ist im Bachelor sowohl bei Frauen (−42,4) als auch bei Männern (−30,1) unter dem Erwartungswert, Naturwissenschaften und Dienstleistungen sind eher ausgeglichen. Dieses Grundmuster bleibt vom Bachelor über den Master bis zum Doktorat bestehen: Die Frauenüberrepräsentation in Pädagogik, Geistes- und Sozialwissenschaften und die Männerüberrepräsentation in Informatik und Technik zeigen sich auch im Master und Doktorat (z. B. Technik Master Frauen −52,3, Männer +23,2; Doktorat Frauen −1,3, Männer +33,0). Allerdings verschieben sich die Stärken etwas, zum Beispiel ist Pädagogik im Doktorat bei Frauen negativ (−22,5), und in Gesundheit und Soziales liegen Männer im Master mit +3,6 nicht mehr unter dem Erwartungswert.
 ```
 
 **4d** (2 P) Nenne zwei mögliche Erklärungen für das Muster. Schreibe dazu
 einen Satz, was der Chi-Quadrat-Test über die Ursachen *nicht* aussagt.
 
 ```text
-<bitte hier Deine Antwort formulieren>
+Zwei mögliche Erklärungen für das Muster sind einerseits geschlechtstypische Rollenbilder, Erziehung und Vorbilder, die die Studien- und Berufswahl beeinflussen, andererseits unterschiedliche Berufsaussichten, Arbeitsbedingungen und die Fachkultur bzw. der Frauenanteil in den einzelnen Fachrichtungen. Der Chi-Quadrat-Test ergibt mit X² = 54 506 bei df = 45 und p < 2,2·10^-16 zwar einen sehr starken statistischen Zusammenhang, er sagt aber nichts über die Ursachen aus und belegt keine Kausalität – er zeigt nur, dass die beobachteten Häufigkeiten nicht der Unabhängigkeitsannahme entsprechen.
 ```
